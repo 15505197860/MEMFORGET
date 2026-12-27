@@ -1,0 +1,251 @@
+{
+  "ratio_of_unprotected": 0.6,
+  "seed": 20261203,
+  "tokenizer": "cl100k_base_proxy",
+  "replaced_sessions": 6247,
+  "modified_files": 24988,
+  "original_tokens": 2167935,
+  "replacement_tokens": 2168282,
+  "personas": [
+    {
+      "period": "weekly",
+      "persona": "academic_researcher",
+      "no_memory": 56,
+      "protected": 12,
+      "eligible": 44,
+      "replaced": 26
+    },
+    {
+      "period": "weekly",
+      "persona": "business_executive",
+      "no_memory": 52,
+      "protected": 14,
+      "eligible": 38,
+      "replaced": 23
+    },
+    {
+      "period": "weekly",
+      "persona": "content_writer",
+      "no_memory": 49,
+      "protected": 12,
+      "eligible": 37,
+      "replaced": 22
+    },
+    {
+      "period": "weekly",
+      "persona": "creative_designer",
+      "no_memory": 44,
+      "protected": 12,
+      "eligible": 32,
+      "replaced": 19
+    },
+    {
+      "period": "weekly",
+      "persona": "financial_analyst",
+      "no_memory": 55,
+      "protected": 14,
+      "eligible": 41,
+      "replaced": 25
+    },
+    {
+      "period": "weekly",
+      "persona": "management_consultant",
+      "no_memory": 48,
+      "protected": 14,
+      "eligible": 34,
+      "replaced": 20
+    },
+    {
+      "period": "weekly",
+      "persona": "marketing_manager",
+      "no_memory": 53,
+      "protected": 12,
+      "eligible": 41,
+      "replaced": 25
+    },
+    {
+      "period": "weekly",
+      "persona": "sales_manager",
+      "no_memory": 58,
+      "protected": 13,
+      "eligible": 45,
+      "replaced": 27
+    },
+    {
+      "period": "weekly",
+      "persona": "software_engineer",
+      "no_memory": 53,
+      "protected": 13,
+      "eligible": 40,
+      "replaced": 24
+    },
+    {
+      "period": "weekly",
+      "persona": "startup_founder",
+      "no_memory": 51,
+      "protected": 12,
+      "eligible": 39,
+      "replaced": 23
+    },
+    {
+      "period": "monthly",
+      "persona": "academic_researcher",
+      "no_memory": 248,
+      "protected": 23,
+      "eligible": 225,
+      "replaced": 135
+    },
+    {
+      "period": "monthly",
+      "persona": "business_executive",
+      "no_memory": 221,
+      "protected": 23,
+      "eligible": 198,
+      "replaced": 119
+    },
+    {
+      "period": "monthly",
+      "persona": "content_writer",
+      "no_memory": 252,
+      "protected": 22,
+      "eligible": 230,
+      "replaced": 138
+    },
+    {
+      "period": "monthly",
+      "persona": "creative_designer",
+      "no_memory": 236,
+      "protected": 22,
+      "eligible": 214,
+      "replaced": 128
+    },
+    {
+      "period": "monthly",
+      "persona": "financial_analyst",
+      "no_memory": 248,
+      "protected": 25,
+      "eligible": 223,
+      "replaced": 134
+    },
+    {
+      "period": "monthly",
+      "persona": "management_consultant",
+      "no_memory": 231,
+      "protected": 22,
+      "eligible": 209,
+      "replaced": 125
+    },
+    {
+      "period": "monthly",
+      "persona": "marketing_manager",
+      "no_memory": 238,
+      "protected": 26,
+      "eligible": 212,
+      "replaced": 127
+    },
+    {
+      "period": "monthly",
+      "persona": "sales_manager",
+      "no_memory": 246,
+      "protected": 26,
+      "eligible": 220,
+      "replaced": 132
+    },
+    {
+      "period": "monthly",
+      "persona": "software_engineer",
+      "no_memory": 246,
+      "protected": 25,
+      "eligible": 221,
+      "replaced": 133
+    },
+    {
+      "period": "monthly",
+      "persona": "startup_founder",
+      "no_memory": 242,
+      "protected": 25,
+      "eligible": 217,
+      "replaced": 130
+    },
+    {
+      "period": "quarterly",
+      "persona": "academic_researcher",
+      "no_memory": 828,
+      "protected": 35,
+      "eligible": 793,
+      "replaced": 476
+    },
+    {
+      "period": "quarterly",
+      "persona": "business_executive",
+      "no_memory": 814,
+      "protected": 35,
+      "eligible": 779,
+      "replaced": 467
+    },
+    {
+      "period": "quarterly",
+      "persona": "content_writer",
+      "no_memory": 836,
+      "protected": 35,
+      "eligible": 801,
+      "replaced": 481
+    },
+    {
+      "period": "quarterly",
+      "persona": "creative_designer",
+      "no_memory": 822,
+      "protected": 35,
+      "eligible": 787,
+      "replaced": 472
+    },
+    {
+      "period": "quarterly",
+      "persona": "financial_analyst",
+      "no_memory": 813,
+      "protected": 34,
+      "eligible": 779,
+      "replaced": 467
+    },
+    {
+      "period": "quarterly",
+      "persona": "management_consultant",
+      "no_memory": 824,
+      "protected": 33,
+      "eligible": 791,
+      "replaced": 475
+    },
+    {
+      "period": "quarterly",
+      "persona": "marketing_manager",
+      "no_memory": 827,
+      "protected": 35,
+      "eligible": 792,
+      "replaced": 475
+    },
+    {
+      "period": "quarterly",
+      "persona": "sales_manager",
+      "no_memory": 818,
+      "protected": 33,
+      "eligible": 785,
+      "replaced": 471
+    },
+    {
+      "period": "quarterly",
+      "persona": "software_engineer",
+      "no_memory": 799,
+      "protected": 35,
+      "eligible": 764,
+      "replaced": 458
+    },
+    {
+      "period": "quarterly",
+      "persona": "startup_founder",
+      "no_memory": 818,
+      "protected": 34,
+      "eligible": 784,
+      "replaced": 470
+    }
+  ]
+}

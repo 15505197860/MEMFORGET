@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "replaced_sessions": 6247,
+  "by_period": {
+    "quarterly": 4712,
+    "monthly": 1301,
+    "weekly": 234
+  },
+  "qa_files_unchanged": 150,
+  "scenario_bundles_passed": 150,
+  "all_audits_ok": true,
+  "max_persona_replaced_token_change_pct": 0.10028972587474928
+}

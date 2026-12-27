@@ -1,0 +1,21 @@
+{
+  "dataset": "allenai/WildChat-1M",
+  "download_provider": "ModelScope",
+  "repo_url": "https://modelscope.cn/datasets/allenai/WildChat-1M",
+  "source_shard": "data\\external\\wildchat\\modelscope\\data\\train-00000-of-00014.parquet",
+  "source_sha256": "abec2a13129db8c0e6a2d3a51ff12644873c748205a6fdf6551fbcb34430e51c",
+  "official_checksum_verified": true,
+  "download_bytes": 230786095,
+  "shard_rows": 59857,
+  "english_rows": 29634,
+  "eligible_after_basic_filters": 24917,
+  "accepted_candidates": 10000,
+  "seed": 20261202,
+  "selection": "Seeded shuffle of eligible rows in a single shard; not a whole-dataset uniform sample",
+  "status": "complete",
+  "license": "ODC-BY",
+  "filter": "English, non-toxic, 2-24 messages, nonempty, conservative sensitive marker filter, 80-60000 characters",
+  "content_review": "Basic candidates only; semantic screening and length matching required before replacement",
+  "candidate_bytes": 53106921,
+  "jsonl_validation": "10000 complete valid rows, unique source IDs"
+}

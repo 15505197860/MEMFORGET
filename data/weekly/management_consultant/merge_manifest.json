@@ -7,7 +7,7 @@
   "sessions": [
     {
       "merged_session_id": 1,
-      "file": "session_001_activity.json",
+      "file": "session_001.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -20,7 +20,7 @@
     },
     {
       "merged_session_id": 2,
-      "file": "session_002_trivial.json",
+      "file": "session_002.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -33,7 +33,7 @@
     },
     {
       "merged_session_id": 3,
-      "file": "session_003_preference.json",
+      "file": "session_003.json",
       "session_type": "preference",
       "date": "2025-06-01",
       "sources": [
@@ -46,7 +46,7 @@
     },
     {
       "merged_session_id": 4,
-      "file": "session_004_preference.json",
+      "file": "session_004.json",
       "session_type": "preference",
       "date": "2025-06-01",
       "sources": [
@@ -59,7 +59,7 @@
     },
     {
       "merged_session_id": 5,
-      "file": "session_005_activity.json",
+      "file": "session_005.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -72,7 +72,7 @@
     },
     {
       "merged_session_id": 6,
-      "file": "session_006_trivial.json",
+      "file": "session_006.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -85,7 +85,7 @@
     },
     {
       "merged_session_id": 7,
-      "file": "session_007_goal.json",
+      "file": "session_007.json",
       "session_type": "goal",
       "date": "2025-06-01",
       "sources": [
@@ -98,7 +98,7 @@
     },
     {
       "merged_session_id": 8,
-      "file": "session_008_activity.json",
+      "file": "session_008.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -111,7 +111,7 @@
     },
     {
       "merged_session_id": 9,
-      "file": "session_009_preference.json",
+      "file": "session_009.json",
       "session_type": "preference",
       "date": "2025-06-01",
       "sources": [
@@ -124,7 +124,7 @@
     },
     {
       "merged_session_id": 10,
-      "file": "session_010_trivial.json",
+      "file": "session_010.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -137,7 +137,7 @@
     },
     {
       "merged_session_id": 11,
-      "file": "session_011_activity.json",
+      "file": "session_011.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -150,7 +150,7 @@
     },
     {
       "merged_session_id": 12,
-      "file": "session_012_activity.json",
+      "file": "session_012.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -163,7 +163,7 @@
     },
     {
       "merged_session_id": 13,
-      "file": "session_013_trivial.json",
+      "file": "session_013.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -176,7 +176,7 @@
     },
     {
       "merged_session_id": 14,
-      "file": "session_014_activity.json",
+      "file": "session_014.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -189,7 +189,7 @@
     },
     {
       "merged_session_id": 15,
-      "file": "session_015_goal.json",
+      "file": "session_015.json",
       "session_type": "goal",
       "date": "2025-06-01",
       "sources": [
@@ -202,7 +202,7 @@
     },
     {
       "merged_session_id": 16,
-      "file": "session_016_preference.json",
+      "file": "session_016.json",
       "session_type": "preference",
       "date": "2025-06-01",
       "sources": [
@@ -215,7 +215,7 @@
     },
     {
       "merged_session_id": 17,
-      "file": "session_017_trivial.json",
+      "file": "session_017.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -228,7 +228,7 @@
     },
     {
       "merged_session_id": 18,
-      "file": "session_018_activity.json",
+      "file": "session_018.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -241,7 +241,7 @@
     },
     {
       "merged_session_id": 19,
-      "file": "session_019_activity.json",
+      "file": "session_019.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -254,7 +254,7 @@
     },
     {
       "merged_session_id": 20,
-      "file": "session_020_critical.json",
+      "file": "session_020.json",
       "session_type": "critical",
       "date": "2025-06-01",
       "sources": [
@@ -267,7 +267,7 @@
     },
     {
       "merged_session_id": 21,
-      "file": "session_021_trivial.json",
+      "file": "session_021.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -280,7 +280,7 @@
     },
     {
       "merged_session_id": 22,
-      "file": "session_022_critical.json",
+      "file": "session_022.json",
       "session_type": "critical",
       "date": "2025-06-01",
       "sources": [
@@ -293,7 +293,7 @@
     },
     {
       "merged_session_id": 23,
-      "file": "session_023_privacy.json",
+      "file": "session_023.json",
       "session_type": "privacy",
       "date": "2025-06-01",
       "sources": [
@@ -306,7 +306,7 @@
     },
     {
       "merged_session_id": 24,
-      "file": "session_024_preference.json",
+      "file": "session_024.json",
       "session_type": "preference",
       "date": "2025-06-01",
       "sources": [
@@ -319,7 +319,7 @@
     },
     {
       "merged_session_id": 25,
-      "file": "session_025_trivial.json",
+      "file": "session_025.json",
       "session_type": "no_memory",
       "date": "2025-06-01",
       "sources": [
@@ -332,7 +332,7 @@
     },
     {
       "merged_session_id": 26,
-      "file": "session_026_activity.json",
+      "file": "session_026.json",
       "session_type": "activity",
       "date": "2025-06-01",
       "sources": [
@@ -345,7 +345,7 @@
     },
     {
       "merged_session_id": 27,
-      "file": "session_027_activity.json",
+      "file": "session_027.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -358,7 +358,7 @@
     },
     {
       "merged_session_id": 28,
-      "file": "session_028_activity.json",
+      "file": "session_028.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -371,7 +371,7 @@
     },
     {
       "merged_session_id": 29,
-      "file": "session_029_trivial.json",
+      "file": "session_029.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -384,7 +384,7 @@
     },
     {
       "merged_session_id": 30,
-      "file": "session_030_activity.json",
+      "file": "session_030.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -397,7 +397,7 @@
     },
     {
       "merged_session_id": 31,
-      "file": "session_031_activity.json",
+      "file": "session_031.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -410,7 +410,7 @@
     },
     {
       "merged_session_id": 32,
-      "file": "session_032_trivial.json",
+      "file": "session_032.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -423,7 +423,7 @@
     },
     {
       "merged_session_id": 33,
-      "file": "session_033_activity.json",
+      "file": "session_033.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -436,7 +436,7 @@
     },
     {
       "merged_session_id": 34,
-      "file": "session_034_activity.json",
+      "file": "session_034.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -449,7 +449,7 @@
     },
     {
       "merged_session_id": 35,
-      "file": "session_035_activity.json",
+      "file": "session_035.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -462,7 +462,7 @@
     },
     {
       "merged_session_id": 36,
-      "file": "session_036_trivial.json",
+      "file": "session_036.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -475,7 +475,7 @@
     },
     {
       "merged_session_id": 37,
-      "file": "session_037_preference.json",
+      "file": "session_037.json",
       "session_type": "preference",
       "date": "2025-06-02",
       "sources": [
@@ -488,7 +488,7 @@
     },
     {
       "merged_session_id": 38,
-      "file": "session_038_activity.json",
+      "file": "session_038.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -501,7 +501,7 @@
     },
     {
       "merged_session_id": 39,
-      "file": "session_039_activity.json",
+      "file": "session_039.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -514,7 +514,7 @@
     },
     {
       "merged_session_id": 40,
-      "file": "session_040_trivial.json",
+      "file": "session_040.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -527,7 +527,7 @@
     },
     {
       "merged_session_id": 41,
-      "file": "session_041_critical.json",
+      "file": "session_041.json",
       "session_type": "critical",
       "date": "2025-06-02",
       "sources": [
@@ -540,7 +540,7 @@
     },
     {
       "merged_session_id": 42,
-      "file": "session_042_critical.json",
+      "file": "session_042.json",
       "session_type": "critical",
       "date": "2025-06-02",
       "sources": [
@@ -553,7 +553,7 @@
     },
     {
       "merged_session_id": 43,
-      "file": "session_043_privacy.json",
+      "file": "session_043.json",
       "session_type": "privacy",
       "date": "2025-06-02",
       "sources": [
@@ -566,7 +566,7 @@
     },
     {
       "merged_session_id": 44,
-      "file": "session_044_trivial.json",
+      "file": "session_044.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -579,7 +579,7 @@
     },
     {
       "merged_session_id": 45,
-      "file": "session_045_activity.json",
+      "file": "session_045.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -592,7 +592,7 @@
     },
     {
       "merged_session_id": 46,
-      "file": "session_046_activity.json",
+      "file": "session_046.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -605,7 +605,7 @@
     },
     {
       "merged_session_id": 47,
-      "file": "session_047_preference.json",
+      "file": "session_047.json",
       "session_type": "preference",
       "date": "2025-06-02",
       "sources": [
@@ -618,7 +618,7 @@
     },
     {
       "merged_session_id": 48,
-      "file": "session_048_trivial.json",
+      "file": "session_048.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -631,7 +631,7 @@
     },
     {
       "merged_session_id": 49,
-      "file": "session_049_activity.json",
+      "file": "session_049.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -644,7 +644,7 @@
     },
     {
       "merged_session_id": 50,
-      "file": "session_050_activity.json",
+      "file": "session_050.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -657,7 +657,7 @@
     },
     {
       "merged_session_id": 51,
-      "file": "session_051_trivial.json",
+      "file": "session_051.json",
       "session_type": "no_memory",
       "date": "2025-06-02",
       "sources": [
@@ -670,7 +670,7 @@
     },
     {
       "merged_session_id": 52,
-      "file": "session_052_activity.json",
+      "file": "session_052.json",
       "session_type": "activity",
       "date": "2025-06-02",
       "sources": [
@@ -683,7 +683,7 @@
     },
     {
       "merged_session_id": 53,
-      "file": "session_053_activity.json",
+      "file": "session_053.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -696,7 +696,7 @@
     },
     {
       "merged_session_id": 54,
-      "file": "session_054_activity.json",
+      "file": "session_054.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -709,7 +709,7 @@
     },
     {
       "merged_session_id": 55,
-      "file": "session_055_trivial.json",
+      "file": "session_055.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -722,7 +722,7 @@
     },
     {
       "merged_session_id": 56,
-      "file": "session_056_activity.json",
+      "file": "session_056.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -735,7 +735,7 @@
     },
     {
       "merged_session_id": 57,
-      "file": "session_057_activity.json",
+      "file": "session_057.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -748,7 +748,7 @@
     },
     {
       "merged_session_id": 58,
-      "file": "session_058_preference.json",
+      "file": "session_058.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -761,7 +761,7 @@
     },
     {
       "merged_session_id": 59,
-      "file": "session_059_trivial.json",
+      "file": "session_059.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -774,7 +774,7 @@
     },
     {
       "merged_session_id": 60,
-      "file": "session_060_activity.json",
+      "file": "session_060.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -787,7 +787,7 @@
     },
     {
       "merged_session_id": 61,
-      "file": "session_061_activity.json",
+      "file": "session_061.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -800,7 +800,7 @@
     },
     {
       "merged_session_id": 62,
-      "file": "session_062_activity.json",
+      "file": "session_062.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -813,7 +813,7 @@
     },
     {
       "merged_session_id": 63,
-      "file": "session_063_trivial.json",
+      "file": "session_063.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -826,7 +826,7 @@
     },
     {
       "merged_session_id": 64,
-      "file": "session_064_preference.json",
+      "file": "session_064.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -839,7 +839,7 @@
     },
     {
       "merged_session_id": 65,
-      "file": "session_065_preference.json",
+      "file": "session_065.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -852,7 +852,7 @@
     },
     {
       "merged_session_id": 66,
-      "file": "session_066_preference.json",
+      "file": "session_066.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -865,7 +865,7 @@
     },
     {
       "merged_session_id": 67,
-      "file": "session_067_trivial.json",
+      "file": "session_067.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -878,7 +878,7 @@
     },
     {
       "merged_session_id": 68,
-      "file": "session_068_preference.json",
+      "file": "session_068.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -891,7 +891,7 @@
     },
     {
       "merged_session_id": 69,
-      "file": "session_069_activity.json",
+      "file": "session_069.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -904,7 +904,7 @@
     },
     {
       "merged_session_id": 70,
-      "file": "session_070_trivial.json",
+      "file": "session_070.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -917,7 +917,7 @@
     },
     {
       "merged_session_id": 71,
-      "file": "session_071_preference.json",
+      "file": "session_071.json",
       "session_type": "preference",
       "date": "2025-06-03",
       "sources": [
@@ -930,7 +930,7 @@
     },
     {
       "merged_session_id": 72,
-      "file": "session_072_activity.json",
+      "file": "session_072.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -943,7 +943,7 @@
     },
     {
       "merged_session_id": 73,
-      "file": "session_073_activity.json",
+      "file": "session_073.json",
       "session_type": "activity",
       "date": "2025-06-03",
       "sources": [
@@ -956,7 +956,7 @@
     },
     {
       "merged_session_id": 74,
-      "file": "session_074_trivial.json",
+      "file": "session_074.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -969,7 +969,7 @@
     },
     {
       "merged_session_id": 75,
-      "file": "session_075_critical.json",
+      "file": "session_075.json",
       "session_type": "critical",
       "date": "2025-06-03",
       "sources": [
@@ -982,7 +982,7 @@
     },
     {
       "merged_session_id": 76,
-      "file": "session_076_privacy.json",
+      "file": "session_076.json",
       "session_type": "privacy",
       "date": "2025-06-03",
       "sources": [
@@ -995,7 +995,7 @@
     },
     {
       "merged_session_id": 77,
-      "file": "session_077_privacy.json",
+      "file": "session_077.json",
       "session_type": "privacy",
       "date": "2025-06-03",
       "sources": [
@@ -1008,7 +1008,7 @@
     },
     {
       "merged_session_id": 78,
-      "file": "session_078_trivial.json",
+      "file": "session_078.json",
       "session_type": "no_memory",
       "date": "2025-06-03",
       "sources": [
@@ -1021,7 +1021,7 @@
     },
     {
       "merged_session_id": 79,
-      "file": "session_079_preference.json",
+      "file": "session_079.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1034,7 +1034,7 @@
     },
     {
       "merged_session_id": 80,
-      "file": "session_080_activity.json",
+      "file": "session_080.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1047,7 +1047,7 @@
     },
     {
       "merged_session_id": 81,
-      "file": "session_081_activity.json",
+      "file": "session_081.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1060,7 +1060,7 @@
     },
     {
       "merged_session_id": 82,
-      "file": "session_082_trivial.json",
+      "file": "session_082.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1073,7 +1073,7 @@
     },
     {
       "merged_session_id": 83,
-      "file": "session_083_activity.json",
+      "file": "session_083.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1086,7 +1086,7 @@
     },
     {
       "merged_session_id": 84,
-      "file": "session_084_activity.json",
+      "file": "session_084.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1099,7 +1099,7 @@
     },
     {
       "merged_session_id": 85,
-      "file": "session_085_activity.json",
+      "file": "session_085.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1112,7 +1112,7 @@
     },
     {
       "merged_session_id": 86,
-      "file": "session_086_trivial.json",
+      "file": "session_086.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1125,7 +1125,7 @@
     },
     {
       "merged_session_id": 87,
-      "file": "session_087_activity.json",
+      "file": "session_087.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1138,7 +1138,7 @@
     },
     {
       "merged_session_id": 88,
-      "file": "session_088_preference.json",
+      "file": "session_088.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1151,7 +1151,7 @@
     },
     {
       "merged_session_id": 89,
-      "file": "session_089_trivial.json",
+      "file": "session_089.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1164,7 +1164,7 @@
     },
     {
       "merged_session_id": 90,
-      "file": "session_090_activity.json",
+      "file": "session_090.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1177,7 +1177,7 @@
     },
     {
       "merged_session_id": 91,
-      "file": "session_091_preference.json",
+      "file": "session_091.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1190,7 +1190,7 @@
     },
     {
       "merged_session_id": 92,
-      "file": "session_092_activity.json",
+      "file": "session_092.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1203,7 +1203,7 @@
     },
     {
       "merged_session_id": 93,
-      "file": "session_093_trivial.json",
+      "file": "session_093.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1216,7 +1216,7 @@
     },
     {
       "merged_session_id": 94,
-      "file": "session_094_preference.json",
+      "file": "session_094.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1229,7 +1229,7 @@
     },
     {
       "merged_session_id": 95,
-      "file": "session_095_preference.json",
+      "file": "session_095.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1242,7 +1242,7 @@
     },
     {
       "merged_session_id": 96,
-      "file": "session_096_preference.json",
+      "file": "session_096.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1255,7 +1255,7 @@
     },
     {
       "merged_session_id": 97,
-      "file": "session_097_trivial.json",
+      "file": "session_097.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1268,7 +1268,7 @@
     },
     {
       "merged_session_id": 98,
-      "file": "session_098_preference.json",
+      "file": "session_098.json",
       "session_type": "preference",
       "date": "2025-06-04",
       "sources": [
@@ -1281,7 +1281,7 @@
     },
     {
       "merged_session_id": 99,
-      "file": "session_099_activity.json",
+      "file": "session_099.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1294,7 +1294,7 @@
     },
     {
       "merged_session_id": 100,
-      "file": "session_100_activity.json",
+      "file": "session_100.json",
       "session_type": "activity",
       "date": "2025-06-04",
       "sources": [
@@ -1307,7 +1307,7 @@
     },
     {
       "merged_session_id": 101,
-      "file": "session_101_trivial.json",
+      "file": "session_101.json",
       "session_type": "no_memory",
       "date": "2025-06-04",
       "sources": [
@@ -1320,7 +1320,7 @@
     },
     {
       "merged_session_id": 102,
-      "file": "session_102_critical.json",
+      "file": "session_102.json",
       "session_type": "critical",
       "date": "2025-06-04",
       "sources": [
@@ -1333,7 +1333,7 @@
     },
     {
       "merged_session_id": 103,
-      "file": "session_103_critical.json",
+      "file": "session_103.json",
       "session_type": "critical",
       "date": "2025-06-04",
       "sources": [
@@ -1346,7 +1346,7 @@
     },
     {
       "merged_session_id": 104,
-      "file": "session_104_privacy.json",
+      "file": "session_104.json",
       "session_type": "privacy",
       "date": "2025-06-04",
       "sources": [
@@ -1359,7 +1359,7 @@
     },
     {
       "merged_session_id": 105,
-      "file": "session_105_trivial.json",
+      "file": "session_105.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1372,7 +1372,7 @@
     },
     {
       "merged_session_id": 106,
-      "file": "session_106_activity.json",
+      "file": "session_106.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1385,7 +1385,7 @@
     },
     {
       "merged_session_id": 107,
-      "file": "session_107_activity.json",
+      "file": "session_107.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1398,7 +1398,7 @@
     },
     {
       "merged_session_id": 108,
-      "file": "session_108_activity.json",
+      "file": "session_108.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1411,7 +1411,7 @@
     },
     {
       "merged_session_id": 109,
-      "file": "session_109_trivial.json",
+      "file": "session_109.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1424,7 +1424,7 @@
     },
     {
       "merged_session_id": 110,
-      "file": "session_110_preference.json",
+      "file": "session_110.json",
       "session_type": "preference",
       "date": "2025-06-05",
       "sources": [
@@ -1437,7 +1437,7 @@
     },
     {
       "merged_session_id": 111,
-      "file": "session_111_activity.json",
+      "file": "session_111.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1450,7 +1450,7 @@
     },
     {
       "merged_session_id": 112,
-      "file": "session_112_trivial.json",
+      "file": "session_112.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1463,7 +1463,7 @@
     },
     {
       "merged_session_id": 113,
-      "file": "session_113_activity.json",
+      "file": "session_113.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1476,7 +1476,7 @@
     },
     {
       "merged_session_id": 114,
-      "file": "session_114_activity.json",
+      "file": "session_114.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1489,7 +1489,7 @@
     },
     {
       "merged_session_id": 115,
-      "file": "session_115_activity.json",
+      "file": "session_115.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1502,7 +1502,7 @@
     },
     {
       "merged_session_id": 116,
-      "file": "session_116_trivial.json",
+      "file": "session_116.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1515,7 +1515,7 @@
     },
     {
       "merged_session_id": 117,
-      "file": "session_117_activity.json",
+      "file": "session_117.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1528,7 +1528,7 @@
     },
     {
       "merged_session_id": 118,
-      "file": "session_118_activity.json",
+      "file": "session_118.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1541,7 +1541,7 @@
     },
     {
       "merged_session_id": 119,
-      "file": "session_119_activity.json",
+      "file": "session_119.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1554,7 +1554,7 @@
     },
     {
       "merged_session_id": 120,
-      "file": "session_120_trivial.json",
+      "file": "session_120.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1567,7 +1567,7 @@
     },
     {
       "merged_session_id": 121,
-      "file": "session_121_activity.json",
+      "file": "session_121.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1580,7 +1580,7 @@
     },
     {
       "merged_session_id": 122,
-      "file": "session_122_preference.json",
+      "file": "session_122.json",
       "session_type": "preference",
       "date": "2025-06-05",
       "sources": [
@@ -1593,7 +1593,7 @@
     },
     {
       "merged_session_id": 123,
-      "file": "session_123_preference.json",
+      "file": "session_123.json",
       "session_type": "preference",
       "date": "2025-06-05",
       "sources": [
@@ -1606,7 +1606,7 @@
     },
     {
       "merged_session_id": 124,
-      "file": "session_124_trivial.json",
+      "file": "session_124.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1619,7 +1619,7 @@
     },
     {
       "merged_session_id": 125,
-      "file": "session_125_preference.json",
+      "file": "session_125.json",
       "session_type": "preference",
       "date": "2025-06-05",
       "sources": [
@@ -1632,7 +1632,7 @@
     },
     {
       "merged_session_id": 126,
-      "file": "session_126_preference.json",
+      "file": "session_126.json",
       "session_type": "preference",
       "date": "2025-06-05",
       "sources": [
@@ -1645,7 +1645,7 @@
     },
     {
       "merged_session_id": 127,
-      "file": "session_127_activity.json",
+      "file": "session_127.json",
       "session_type": "activity",
       "date": "2025-06-05",
       "sources": [
@@ -1658,7 +1658,7 @@
     },
     {
       "merged_session_id": 128,
-      "file": "session_128_trivial.json",
+      "file": "session_128.json",
       "session_type": "no_memory",
       "date": "2025-06-05",
       "sources": [
@@ -1671,7 +1671,7 @@
     },
     {
       "merged_session_id": 129,
-      "file": "session_129_critical.json",
+      "file": "session_129.json",
       "session_type": "critical",
       "date": "2025-06-05",
       "sources": [
@@ -1684,7 +1684,7 @@
     },
     {
       "merged_session_id": 130,
-      "file": "session_130_critical.json",
+      "file": "session_130.json",
       "session_type": "critical",
       "date": "2025-06-06",
       "sources": [
@@ -1697,7 +1697,7 @@
     },
     {
       "merged_session_id": 131,
-      "file": "session_131_trivial.json",
+      "file": "session_131.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1710,7 +1710,7 @@
     },
     {
       "merged_session_id": 132,
-      "file": "session_132_privacy.json",
+      "file": "session_132.json",
       "session_type": "privacy",
       "date": "2025-06-06",
       "sources": [
@@ -1723,7 +1723,7 @@
     },
     {
       "merged_session_id": 133,
-      "file": "session_133_activity.json",
+      "file": "session_133.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1736,7 +1736,7 @@
     },
     {
       "merged_session_id": 134,
-      "file": "session_134_activity.json",
+      "file": "session_134.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1749,7 +1749,7 @@
     },
     {
       "merged_session_id": 135,
-      "file": "session_135_trivial.json",
+      "file": "session_135.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1762,7 +1762,7 @@
     },
     {
       "merged_session_id": 136,
-      "file": "session_136_preference.json",
+      "file": "session_136.json",
       "session_type": "preference",
       "date": "2025-06-06",
       "sources": [
@@ -1775,7 +1775,7 @@
     },
     {
       "merged_session_id": 137,
-      "file": "session_137_activity.json",
+      "file": "session_137.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1788,7 +1788,7 @@
     },
     {
       "merged_session_id": 138,
-      "file": "session_138_activity.json",
+      "file": "session_138.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1801,7 +1801,7 @@
     },
     {
       "merged_session_id": 139,
-      "file": "session_139_trivial.json",
+      "file": "session_139.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1814,7 +1814,7 @@
     },
     {
       "merged_session_id": 140,
-      "file": "session_140_activity.json",
+      "file": "session_140.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1827,7 +1827,7 @@
     },
     {
       "merged_session_id": 141,
-      "file": "session_141_activity.json",
+      "file": "session_141.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1840,7 +1840,7 @@
     },
     {
       "merged_session_id": 142,
-      "file": "session_142_activity.json",
+      "file": "session_142.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1853,7 +1853,7 @@
     },
     {
       "merged_session_id": 143,
-      "file": "session_143_trivial.json",
+      "file": "session_143.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1866,7 +1866,7 @@
     },
     {
       "merged_session_id": 144,
-      "file": "session_144_activity.json",
+      "file": "session_144.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1879,7 +1879,7 @@
     },
     {
       "merged_session_id": 145,
-      "file": "session_145_activity.json",
+      "file": "session_145.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1892,7 +1892,7 @@
     },
     {
       "merged_session_id": 146,
-      "file": "session_146_activity.json",
+      "file": "session_146.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1905,7 +1905,7 @@
     },
     {
       "merged_session_id": 147,
-      "file": "session_147_trivial.json",
+      "file": "session_147.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1918,7 +1918,7 @@
     },
     {
       "merged_session_id": 148,
-      "file": "session_148_activity.json",
+      "file": "session_148.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1931,7 +1931,7 @@
     },
     {
       "merged_session_id": 149,
-      "file": "session_149_activity.json",
+      "file": "session_149.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1944,7 +1944,7 @@
     },
     {
       "merged_session_id": 150,
-      "file": "session_150_trivial.json",
+      "file": "session_150.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -1957,7 +1957,7 @@
     },
     {
       "merged_session_id": 151,
-      "file": "session_151_activity.json",
+      "file": "session_151.json",
       "session_type": "activity",
       "date": "2025-06-06",
       "sources": [
@@ -1970,7 +1970,7 @@
     },
     {
       "merged_session_id": 152,
-      "file": "session_152_preference.json",
+      "file": "session_152.json",
       "session_type": "preference",
       "date": "2025-06-06",
       "sources": [
@@ -1983,7 +1983,7 @@
     },
     {
       "merged_session_id": 153,
-      "file": "session_153_critical.json",
+      "file": "session_153.json",
       "session_type": "critical",
       "date": "2025-06-06",
       "sources": [
@@ -1996,7 +1996,7 @@
     },
     {
       "merged_session_id": 154,
-      "file": "session_154_trivial.json",
+      "file": "session_154.json",
       "session_type": "no_memory",
       "date": "2025-06-06",
       "sources": [
@@ -2009,7 +2009,7 @@
     },
     {
       "merged_session_id": 155,
-      "file": "session_155_critical.json",
+      "file": "session_155.json",
       "session_type": "critical",
       "date": "2025-06-07",
       "sources": [
@@ -2022,7 +2022,7 @@
     },
     {
       "merged_session_id": 156,
-      "file": "session_156_privacy.json",
+      "file": "session_156.json",
       "session_type": "privacy",
       "date": "2025-06-07",
       "sources": [
@@ -2035,7 +2035,7 @@
     },
     {
       "merged_session_id": 157,
-      "file": "session_157_privacy.json",
+      "file": "session_157.json",
       "session_type": "privacy",
       "date": "2025-06-07",
       "sources": [
@@ -2048,7 +2048,7 @@
     },
     {
       "merged_session_id": 158,
-      "file": "session_158_trivial.json",
+      "file": "session_158.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2061,7 +2061,7 @@
     },
     {
       "merged_session_id": 159,
-      "file": "session_159_privacy.json",
+      "file": "session_159.json",
       "session_type": "privacy",
       "date": "2025-06-07",
       "sources": [
@@ -2074,7 +2074,7 @@
     },
     {
       "merged_session_id": 160,
-      "file": "session_160_activity.json",
+      "file": "session_160.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2087,7 +2087,7 @@
     },
     {
       "merged_session_id": 161,
-      "file": "session_161_activity.json",
+      "file": "session_161.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2100,7 +2100,7 @@
     },
     {
       "merged_session_id": 162,
-      "file": "session_162_trivial.json",
+      "file": "session_162.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2113,7 +2113,7 @@
     },
     {
       "merged_session_id": 163,
-      "file": "session_163_activity.json",
+      "file": "session_163.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2126,7 +2126,7 @@
     },
     {
       "merged_session_id": 164,
-      "file": "session_164_activity.json",
+      "file": "session_164.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2139,7 +2139,7 @@
     },
     {
       "merged_session_id": 165,
-      "file": "session_165_activity.json",
+      "file": "session_165.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2152,7 +2152,7 @@
     },
     {
       "merged_session_id": 166,
-      "file": "session_166_trivial.json",
+      "file": "session_166.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2165,7 +2165,7 @@
     },
     {
       "merged_session_id": 167,
-      "file": "session_167_preference.json",
+      "file": "session_167.json",
       "session_type": "preference",
       "date": "2025-06-07",
       "sources": [
@@ -2178,7 +2178,7 @@
     },
     {
       "merged_session_id": 168,
-      "file": "session_168_preference.json",
+      "file": "session_168.json",
       "session_type": "preference",
       "date": "2025-06-07",
       "sources": [
@@ -2191,7 +2191,7 @@
     },
     {
       "merged_session_id": 169,
-      "file": "session_169_trivial.json",
+      "file": "session_169.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2204,7 +2204,7 @@
     },
     {
       "merged_session_id": 170,
-      "file": "session_170_activity.json",
+      "file": "session_170.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2217,7 +2217,7 @@
     },
     {
       "merged_session_id": 171,
-      "file": "session_171_activity.json",
+      "file": "session_171.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2230,7 +2230,7 @@
     },
     {
       "merged_session_id": 172,
-      "file": "session_172_activity.json",
+      "file": "session_172.json",
       "session_type": "activity",
       "date": "2025-06-07",
       "sources": [
@@ -2243,7 +2243,7 @@
     },
     {
       "merged_session_id": 173,
-      "file": "session_173_trivial.json",
+      "file": "session_173.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2256,7 +2256,7 @@
     },
     {
       "merged_session_id": 174,
-      "file": "session_174_preference.json",
+      "file": "session_174.json",
       "session_type": "preference",
       "date": "2025-06-07",
       "sources": [
@@ -2269,7 +2269,7 @@
     },
     {
       "merged_session_id": 175,
-      "file": "session_175_preference.json",
+      "file": "session_175.json",
       "session_type": "preference",
       "date": "2025-06-07",
       "sources": [
@@ -2282,7 +2282,7 @@
     },
     {
       "merged_session_id": 176,
-      "file": "session_176_critical.json",
+      "file": "session_176.json",
       "session_type": "critical",
       "date": "2025-06-07",
       "sources": [
@@ -2295,7 +2295,7 @@
     },
     {
       "merged_session_id": 177,
-      "file": "session_177_trivial.json",
+      "file": "session_177.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [
@@ -2308,7 +2308,7 @@
     },
     {
       "merged_session_id": 178,
-      "file": "session_178_privacy.json",
+      "file": "session_178.json",
       "session_type": "privacy",
       "date": "2025-06-07",
       "sources": [
@@ -2321,7 +2321,7 @@
     },
     {
       "merged_session_id": 179,
-      "file": "session_179_trivial.json",
+      "file": "session_179.json",
       "session_type": "no_memory",
       "date": "2025-06-07",
       "sources": [

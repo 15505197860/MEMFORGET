@@ -84,7 +84,7 @@
   "sessions": [
     {
       "new_session_id": 1,
-      "file": "session_001_trivial.json",
+      "file": "session_001.json",
       "original_session_id": 4,
       "session_type": "no_memory",
       "operation": null,
@@ -96,7 +96,7 @@
     },
     {
       "new_session_id": 2,
-      "file": "session_002_trivial.json",
+      "file": "session_002.json",
       "original_session_id": 5,
       "session_type": "no_memory",
       "operation": null,
@@ -108,7 +108,7 @@
     },
     {
       "new_session_id": 3,
-      "file": "session_003_trivial.json",
+      "file": "session_003.json",
       "original_session_id": 9,
       "session_type": "no_memory",
       "operation": null,
@@ -120,7 +120,7 @@
     },
     {
       "new_session_id": 4,
-      "file": "session_004_trivial.json",
+      "file": "session_004.json",
       "original_session_id": 10,
       "session_type": "no_memory",
       "operation": null,
@@ -132,7 +132,7 @@
     },
     {
       "new_session_id": 5,
-      "file": "session_005_trivial.json",
+      "file": "session_005.json",
       "original_session_id": 13,
       "session_type": "no_memory",
       "operation": null,
@@ -144,7 +144,7 @@
     },
     {
       "new_session_id": 6,
-      "file": "session_006_preference.json",
+      "file": "session_006.json",
       "original_session_id": 6,
       "session_type": "preference",
       "operation": "add",
@@ -156,7 +156,7 @@
     },
     {
       "new_session_id": 7,
-      "file": "session_007_trivial.json",
+      "file": "session_007.json",
       "original_session_id": 16,
       "session_type": "no_memory",
       "operation": null,
@@ -168,7 +168,7 @@
     },
     {
       "new_session_id": 8,
-      "file": "session_008_trivial.json",
+      "file": "session_008.json",
       "original_session_id": 18,
       "session_type": "no_memory",
       "operation": null,
@@ -180,7 +180,7 @@
     },
     {
       "new_session_id": 9,
-      "file": "session_009_trivial.json",
+      "file": "session_009.json",
       "original_session_id": 31,
       "session_type": "no_memory",
       "operation": null,
@@ -192,7 +192,7 @@
     },
     {
       "new_session_id": 10,
-      "file": "session_010_preference.json",
+      "file": "session_010.json",
       "original_session_id": 10,
       "session_type": "preference",
       "operation": "delete",
@@ -204,7 +204,7 @@
     },
     {
       "new_session_id": 11,
-      "file": "session_011_trivial.json",
+      "file": "session_011.json",
       "original_session_id": 32,
       "session_type": "no_memory",
       "operation": null,
@@ -216,7 +216,7 @@
     },
     {
       "new_session_id": 12,
-      "file": "session_012_trivial.json",
+      "file": "session_012.json",
       "original_session_id": 34,
       "session_type": "no_memory",
       "operation": null,
@@ -228,7 +228,7 @@
     },
     {
       "new_session_id": 13,
-      "file": "session_013_trivial.json",
+      "file": "session_013.json",
       "original_session_id": 35,
       "session_type": "no_memory",
       "operation": null,
@@ -240,7 +240,7 @@
     },
     {
       "new_session_id": 14,
-      "file": "session_014_trivial.json",
+      "file": "session_014.json",
       "original_session_id": 37,
       "session_type": "no_memory",
       "operation": null,
@@ -252,7 +252,7 @@
     },
     {
       "new_session_id": 15,
-      "file": "session_015_preference.json",
+      "file": "session_015.json",
       "original_session_id": 15,
       "session_type": "preference",
       "operation": "add",
@@ -264,7 +264,7 @@
     },
     {
       "new_session_id": 16,
-      "file": "session_016_trivial.json",
+      "file": "session_016.json",
       "original_session_id": 41,
       "session_type": "no_memory",
       "operation": null,
@@ -276,7 +276,7 @@
     },
     {
       "new_session_id": 17,
-      "file": "session_017_trivial.json",
+      "file": "session_017.json",
       "original_session_id": 43,
       "session_type": "no_memory",
       "operation": null,
@@ -288,7 +288,7 @@
     },
     {
       "new_session_id": 18,
-      "file": "session_018_trivial.json",
+      "file": "session_018.json",
       "original_session_id": 44,
       "session_type": "no_memory",
       "operation": null,
@@ -300,7 +300,7 @@
     },
     {
       "new_session_id": 19,
-      "file": "session_019_preference.json",
+      "file": "session_019.json",
       "original_session_id": 19,
       "session_type": "preference",
       "operation": "delete",
@@ -312,7 +312,7 @@
     },
     {
       "new_session_id": 20,
-      "file": "session_020_trivial.json",
+      "file": "session_020.json",
       "original_session_id": 47,
       "session_type": "no_memory",
       "operation": null,
@@ -324,7 +324,7 @@
     },
     {
       "new_session_id": 21,
-      "file": "session_021_trivial.json",
+      "file": "session_021.json",
       "original_session_id": 51,
       "session_type": "no_memory",
       "operation": null,
@@ -336,7 +336,7 @@
     },
     {
       "new_session_id": 22,
-      "file": "session_022_trivial.json",
+      "file": "session_022.json",
       "original_session_id": 53,
       "session_type": "no_memory",
       "operation": null,
@@ -348,7 +348,7 @@
     },
     {
       "new_session_id": 23,
-      "file": "session_023_trivial.json",
+      "file": "session_023.json",
       "original_session_id": 59,
       "session_type": "no_memory",
       "operation": null,
@@ -360,7 +360,7 @@
     },
     {
       "new_session_id": 24,
-      "file": "session_024_preference.json",
+      "file": "session_024.json",
       "original_session_id": 24,
       "session_type": "preference",
       "operation": "add",
@@ -372,7 +372,7 @@
     },
     {
       "new_session_id": 25,
-      "file": "session_025_trivial.json",
+      "file": "session_025.json",
       "original_session_id": 65,
       "session_type": "no_memory",
       "operation": null,
@@ -384,7 +384,7 @@
     },
     {
       "new_session_id": 26,
-      "file": "session_026_trivial.json",
+      "file": "session_026.json",
       "original_session_id": 68,
       "session_type": "no_memory",
       "operation": null,
@@ -396,7 +396,7 @@
     },
     {
       "new_session_id": 27,
-      "file": "session_027_trivial.json",
+      "file": "session_027.json",
       "original_session_id": 71,
       "session_type": "no_memory",
       "operation": null,
@@ -408,7 +408,7 @@
     },
     {
       "new_session_id": 28,
-      "file": "session_028_trivial.json",
+      "file": "session_028.json",
       "original_session_id": 75,
       "session_type": "no_memory",
       "operation": null,
@@ -420,7 +420,7 @@
     },
     {
       "new_session_id": 29,
-      "file": "session_029_preference.json",
+      "file": "session_029.json",
       "original_session_id": 29,
       "session_type": "preference",
       "operation": "delete",
@@ -432,7 +432,7 @@
     },
     {
       "new_session_id": 30,
-      "file": "session_030_trivial.json",
+      "file": "session_030.json",
       "original_session_id": 77,
       "session_type": "no_memory",
       "operation": null,
@@ -444,7 +444,7 @@
     },
     {
       "new_session_id": 31,
-      "file": "session_031_trivial.json",
+      "file": "session_031.json",
       "original_session_id": 83,
       "session_type": "no_memory",
       "operation": null,
@@ -456,7 +456,7 @@
     },
     {
       "new_session_id": 32,
-      "file": "session_032_trivial.json",
+      "file": "session_032.json",
       "original_session_id": 86,
       "session_type": "no_memory",
       "operation": null,
@@ -468,7 +468,7 @@
     },
     {
       "new_session_id": 33,
-      "file": "session_033_preference.json",
+      "file": "session_033.json",
       "original_session_id": 33,
       "session_type": "preference",
       "operation": "add",
@@ -480,7 +480,7 @@
     },
     {
       "new_session_id": 34,
-      "file": "session_034_trivial.json",
+      "file": "session_034.json",
       "original_session_id": 91,
       "session_type": "no_memory",
       "operation": null,
@@ -492,7 +492,7 @@
     },
     {
       "new_session_id": 35,
-      "file": "session_035_trivial.json",
+      "file": "session_035.json",
       "original_session_id": 94,
       "session_type": "no_memory",
       "operation": null,
@@ -504,7 +504,7 @@
     },
     {
       "new_session_id": 36,
-      "file": "session_036_trivial.json",
+      "file": "session_036.json",
       "original_session_id": 95,
       "session_type": "no_memory",
       "operation": null,
@@ -516,7 +516,7 @@
     },
     {
       "new_session_id": 37,
-      "file": "session_037_trivial.json",
+      "file": "session_037.json",
       "original_session_id": 96,
       "session_type": "no_memory",
       "operation": null,
@@ -528,7 +528,7 @@
     },
     {
       "new_session_id": 38,
-      "file": "session_038_preference.json",
+      "file": "session_038.json",
       "original_session_id": 38,
       "session_type": "preference",
       "operation": "delete",
@@ -540,7 +540,7 @@
     },
     {
       "new_session_id": 39,
-      "file": "session_039_trivial.json",
+      "file": "session_039.json",
       "original_session_id": 99,
       "session_type": "no_memory",
       "operation": null,
@@ -552,7 +552,7 @@
     },
     {
       "new_session_id": 40,
-      "file": "session_040_trivial.json",
+      "file": "session_040.json",
       "original_session_id": 101,
       "session_type": "no_memory",
       "operation": null,
@@ -564,7 +564,7 @@
     },
     {
       "new_session_id": 41,
-      "file": "session_041_trivial.json",
+      "file": "session_041.json",
       "original_session_id": 104,
       "session_type": "no_memory",
       "operation": null,
@@ -576,7 +576,7 @@
     },
     {
       "new_session_id": 42,
-      "file": "session_042_trivial.json",
+      "file": "session_042.json",
       "original_session_id": 107,
       "session_type": "no_memory",
       "operation": null,
@@ -588,7 +588,7 @@
     },
     {
       "new_session_id": 43,
-      "file": "session_043_preference.json",
+      "file": "session_043.json",
       "original_session_id": 39,
       "session_type": "preference",
       "operation": "add",
@@ -600,7 +600,7 @@
     },
     {
       "new_session_id": 44,
-      "file": "session_044_trivial.json",
+      "file": "session_044.json",
       "original_session_id": 108,
       "session_type": "no_memory",
       "operation": null,
@@ -612,7 +612,7 @@
     },
     {
       "new_session_id": 45,
-      "file": "session_045_trivial.json",
+      "file": "session_045.json",
       "original_session_id": 111,
       "session_type": "no_memory",
       "operation": null,
@@ -624,7 +624,7 @@
     },
     {
       "new_session_id": 46,
-      "file": "session_046_trivial.json",
+      "file": "session_046.json",
       "original_session_id": 117,
       "session_type": "no_memory",
       "operation": null,
@@ -636,7 +636,7 @@
     },
     {
       "new_session_id": 47,
-      "file": "session_047_preference.json",
+      "file": "session_047.json",
       "original_session_id": 58,
       "session_type": "preference",
       "operation": "delete",
@@ -648,7 +648,7 @@
     },
     {
       "new_session_id": 48,
-      "file": "session_048_trivial.json",
+      "file": "session_048.json",
       "original_session_id": 125,
       "session_type": "no_memory",
       "operation": null,
@@ -660,7 +660,7 @@
     },
     {
       "new_session_id": 49,
-      "file": "session_049_trivial.json",
+      "file": "session_049.json",
       "original_session_id": 127,
       "session_type": "no_memory",
       "operation": null,
@@ -672,7 +672,7 @@
     },
     {
       "new_session_id": 50,
-      "file": "session_050_trivial.json",
+      "file": "session_050.json",
       "original_session_id": 128,
       "session_type": "no_memory",
       "operation": null,
@@ -684,7 +684,7 @@
     },
     {
       "new_session_id": 51,
-      "file": "session_051_trivial.json",
+      "file": "session_051.json",
       "original_session_id": 131,
       "session_type": "no_memory",
       "operation": null,
@@ -696,7 +696,7 @@
     },
     {
       "new_session_id": 52,
-      "file": "session_052_preference.json",
+      "file": "session_052.json",
       "original_session_id": 118,
       "session_type": "preference",
       "operation": "add",
@@ -708,7 +708,7 @@
     },
     {
       "new_session_id": 53,
-      "file": "session_053_trivial.json",
+      "file": "session_053.json",
       "original_session_id": 139,
       "session_type": "no_memory",
       "operation": null,
@@ -720,7 +720,7 @@
     },
     {
       "new_session_id": 54,
-      "file": "session_054_trivial.json",
+      "file": "session_054.json",
       "original_session_id": 140,
       "session_type": "no_memory",
       "operation": null,
@@ -732,7 +732,7 @@
     },
     {
       "new_session_id": 55,
-      "file": "session_055_trivial.json",
+      "file": "session_055.json",
       "original_session_id": 141,
       "session_type": "no_memory",
       "operation": null,
@@ -744,7 +744,7 @@
     },
     {
       "new_session_id": 56,
-      "file": "session_056_preference.json",
+      "file": "session_056.json",
       "original_session_id": 124,
       "session_type": "preference",
       "operation": "delete",
@@ -756,7 +756,7 @@
     },
     {
       "new_session_id": 57,
-      "file": "session_057_trivial.json",
+      "file": "session_057.json",
       "original_session_id": 142,
       "session_type": "no_memory",
       "operation": null,
@@ -768,7 +768,7 @@
     },
     {
       "new_session_id": 58,
-      "file": "session_058_trivial.json",
+      "file": "session_058.json",
       "original_session_id": 143,
       "session_type": "no_memory",
       "operation": null,
@@ -780,7 +780,7 @@
     },
     {
       "new_session_id": 59,
-      "file": "session_059_trivial.json",
+      "file": "session_059.json",
       "original_session_id": 146,
       "session_type": "no_memory",
       "operation": null,
@@ -792,7 +792,7 @@
     },
     {
       "new_session_id": 60,
-      "file": "session_060_trivial.json",
+      "file": "session_060.json",
       "original_session_id": 147,
       "session_type": "no_memory",
       "operation": null,
@@ -804,7 +804,7 @@
     },
     {
       "new_session_id": 61,
-      "file": "session_061_trivial.json",
+      "file": "session_061.json",
       "original_session_id": 148,
       "session_type": "no_memory",
       "operation": null,
